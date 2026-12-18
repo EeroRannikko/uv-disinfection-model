@@ -1,0 +1,9 @@
+organism,strain,category,lamp_type,wavelength_nm,germicidal_factor,d1_mj_cm2,d2_mj_cm2,d3_mj_cm2,d4_mj_cm2,relative_humidity,note,ref_no
+Human coronavirus 229E,VR-740,virus,KrCl excilamp,222,,0.6,1.1,1.7,,,TCID50; medium: air,186
+Human coronavirus OC43,VR-1558,virus,KrCl excilamp,222,,0.4,0.8,1.2,1.6,,TCID50; medium: air,186
+Murine hepatitis virus,MHV,virus,LP mercury,254,,0.67,,,,,"0.6 mJ/cm2 for 0.9 log reduction in air; d1 derived",233
+Influenza A virus,H1N1 A/PR/8/34,virus,LP mercury,254,,0.7,,,,25%,fluorescent focus reduction assay; medium: air,207
+Influenza A virus,H1N1 A/PR/8/34,virus,LP mercury,254,,1,,,,50%,fluorescent focus reduction assay; medium: air,207
+Influenza A virus,H1N1 A/PR/8/34,virus,LP mercury,254,,1,,,,75%,fluorescent focus reduction assay; medium: air,207
+Bacillus subtilis,ATCC 6633,bacterial spore,LP mercury,254,,21,37,54,,50-60%,medium: air,103
+Bacillus subtilis,ATCC 6633,bacterial spore,LP mercury,254,,18,31,44,,70-83%,medium: air,103

@@ -1,0 +1,6 @@
+organism,wavelength_nm,k_m2_per_J,k_ci_low,k_ci_high,d90_mj_cm2,medium,note,source_doi
+HCoV-229E,222,0.41,0.25,0.48,0.56,aerosol,filtered KrCl excimer; k reported as 4.1 cm2/mJ,10.1038/s41598-020-67211-2
+HCoV-OC43,222,0.59,0.38,0.71,0.39,aerosol,filtered KrCl excimer; k reported as 5.9 cm2/mJ,10.1038/s41598-020-67211-2
+Influenza A H1N1,222,0.18,0.15,0.21,1.28,aerosol,k reported as 1.8 cm2/mJ; D95 1.6 mJ/cm2; D90 derived,10.1038/s41598-018-21058-w
+Influenza A H1N1,254,0.272,0.23,0.272,0.85,aerosol,derived from McDevitt D95 1.1 mJ/cm2 as cited by Welch 2018; NIST reads the same study as D90 1.0 mJ/cm2 giving k 0.23 (18 pct spread) stored as k_ci_low,10.1038/s41598-018-21058-w
+SARS-CoV-2,254,0.377,,,0.61,aerosol,K 3.77e-3 cm2/(uW*s) used by Park 2022; original Walker & Ko 2007,10.1016/j.scs.2022.104048

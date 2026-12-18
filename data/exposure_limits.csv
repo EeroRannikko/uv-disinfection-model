@@ -1,0 +1,5 @@
+guideline,wavelength_nm,tissue,limit_8h_mj_cm2,note,source
+icnirp2004,222,both,22.4,interpolated with Eqn 2a since 222 nm is not tabulated,ICNIRP 2004 Health Physics 87(2):171-186
+icnirp2004,254,both,6.0,tabulated value,ICNIRP 2004 Health Physics 87(2):171-186
+acgih2022,222,eye,161.0,ACGIH 2022 TLVs as reported in Eadie et al. 2022,10.1038/s41598-022-08462-z
+acgih2022,222,skin,479.0,ACGIH 2022 TLVs as reported in Eadie et al. 2022,10.1038/s41598-022-08462-z
